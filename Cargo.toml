@@ -1,0 +1,20 @@
+[package]
+name = "gdal2tiles-rs"
+version = "0.3.0"
+edition = "2021"
+description = "Pure-Rust rewrite of gdal2tiles-leaflet: raster image -> XYZ/TMS tile pyramid for Leaflet (no GDAL needed)"
+license = "MIT"
+
+[[bin]]
+name = "gdal2tiles"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff", "bmp", "gif", "webp"] }
+rayon = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

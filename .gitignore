@@ -1,0 +1,13 @@
+# Rust build output
+/target
+
+# Backtraces emitted on panic
+rustc-ice-*.txt
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
